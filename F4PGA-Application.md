@@ -29,6 +29,7 @@ June 27 – Understand existing bash toolchain wrappers
 July 4 - Understand existing bash toolchain wrappers
 
 July 11 – Understand OS environment dependencies to run python toolchain wrappers
+
 July 18 – Research python config file options
 
 July 25 – Progress check-in and feedback
