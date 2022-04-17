@@ -10,7 +10,7 @@ The universality of using F4PGA to target any FPGA device is crucial to the wide
 
 ## Deliverables
 
-The main objective of this project is to port the toolchain bash wrapper scripts to python, and which will (1) be agnostics to any FPGA device and (2) will also run on any operating system.
+The main objective of this project is to port the toolchain Xilinx series 7 bash wrapper scripts to python, which will (1) be agnostic to any FPGA device and (2) will also run on any operating system.
 
 ## Project Details
 
